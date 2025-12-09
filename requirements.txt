@@ -1,0 +1,11 @@
+# Temporal PostgreSQL to Cassandra Migration Tool
+# Python 3.8 - 3.11 recommended (3.12+ has cassandra-driver compatibility issues)
+
+# Core dependencies
+psycopg2-binary>=2.9.0      # PostgreSQL adapter
+cassandra-driver>=3.28.0    # Cassandra driver
+tqdm>=4.65.0                # Progress bars
+
+# Transitive dependencies (pinned for reproducibility)
+click>=8.0.0                # CLI framework (required by geomet)
+geomet>=1.1.0               # Geometry support (required by cassandra-driver)
